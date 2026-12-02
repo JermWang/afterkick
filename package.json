@@ -8,7 +8,8 @@
     "test": "node --test test/*.test.mjs",
     "deploy:launcher": "node --env-file-if-exists=.env scripts/deploy.mjs",
     "local:fork": "node scripts/local-fork.mjs",
-    "keys": "node scripts/keys.mjs"
+    "keys": "node scripts/keys.mjs",
+    "check:live": "node scripts/check-live.mjs"
   },
   "engines": {
     "node": ">=22.12"
