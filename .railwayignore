@@ -6,3 +6,4 @@ test/
 .env
 *.log
 .claude/
+public/kit/afterkick-demo FINAL.mp4
