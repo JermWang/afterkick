@@ -2,6 +2,7 @@ AFTERKICK: LAUNCH COPY
 Every line below matches what the code does (see /proof and the rulebook). Post the launch thread only after the
 launcher is deployed on Elysium mainnet and the first real round shows its transactions on /proof.
 Site: https://afterkick.xyz · X: https://x.com/afterkick_
+CA ($AFTERKICK on Elysium): 0x0e2D4FBDae4A38c03c59F402433E36592Dfb8311
 
 ------------------------------------------------------------------
 X NAME / HANDLE

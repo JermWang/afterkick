@@ -85,9 +85,22 @@
     const b = $('#bugCa'); b.hidden = false; $('#bugCaTxt').textContent = short(ca); b.onclick = () => copy(ca, 'Contract address');
     $('#bug').classList.add('has-ca');
     const k = $('#kickCa'); k.hidden = false; $('#kickCaTxt').textContent = ca.slice(0, 8) + '…' + ca.slice(-6); $('#kickCaCopy').onclick = () => copy(ca, 'Contract address');
-    $('#kickCaBuy').href = '/coin/' + ca; $('#kickCaChart').href = addrUrl(ca);
+    // $AFTERKICK trades on Uniswap v4 on Elysium (it was not launched through the Afterkick launcher)
+    $('#kickCaBuy').href = 'https://app.uniswap.org/swap?chain=elysium&inputCurrency=NATIVE&outputCurrency=' + ca;
+    $('#kickCaChart').href = 'https://dexscreener.com/elysium/' + ca;
+    caPrice(ca); setInterval(() => caPrice(ca), 30000);
     fitBug();
     const f = $('#footCa'); f.hidden = false; f.textContent = 'CA ' + ca; f.onclick = () => copy(ca, 'Contract address');
+  }
+  // the live price of $AFTERKICK from DexScreener (hidden until it answers)
+  async function caPrice(ca) {
+    try {
+      const r = await fetch('https://api.dexscreener.com/tokens/v1/elysium/' + ca); if (!r.ok) return;
+      const L = await r.json(), p = Array.isArray(L) && L.filter(x => x && +x.priceUsd > 0).sort((a, b) => ((b.liquidity || {}).usd || 0) - ((a.liquidity || {}).usd || 0))[0]; if (!p) return;
+      const mc = +(p.marketCap || p.fdv || 0), ch = p.priceChange && p.priceChange.h24, el = $('#kickCaPx');
+      el.innerHTML = `<i></i>$${esc(px(+p.priceUsd))}${mc ? ` <span>MC ${esc(usd(mc))}</span>` : ''}${ch != null && isFinite(+ch) ? ` <b class="${+ch >= 0 ? 'up' : 'dn'}">${esc(pct(+ch))}</b>` : ''}`;
+      el.hidden = false;
+    } catch (_) { }
   }
   function paintFoot() {
     if (!CFG) return;
