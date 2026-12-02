@@ -1,7 +1,7 @@
 AFTERKICK: LAUNCH GUIDE
 
 Done:
-- Site and engine on Railway: https://afterkick-production.up.railway.app (its own server, volume at /data).
+- Site and engine on Railway: https://afterkick.xyz (its own server, volume at /data).
 - The server made its own keys on its volume; an offline backup is at %USERPROFILE%\.afterkick\server-keys-backup.json.
   Keep that file private. It holds the key to every coin's wallet and Hyperliquid account.
 - Treasury and launcher owner: 0x2379D861381cAC5e936083c6bd89f934B39276DA. Its key is TREASURY_PRIVATE_KEY in

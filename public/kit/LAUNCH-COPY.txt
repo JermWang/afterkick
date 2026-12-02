@@ -1,17 +1,17 @@
 AFTERKICK: LAUNCH COPY
 Every line below matches what the code does (see /proof and the rulebook). Post the launch thread only after the
 launcher is deployed on Elysium mainnet and the first real round shows its transactions on /proof.
-Replace SITE with the live domain (currently https://afterkick-production.up.railway.app).
+Site: https://afterkick.xyz · X: https://x.com/afterkick_
 
 ------------------------------------------------------------------
-X NAME
-Afterkick
+X NAME / HANDLE
+Afterkick · @afterkick_
 
 X BIO (160 max)
 Pick a side. Play the lineup. Coins on Elysium whose trading fees trade Hyperliquid perps. Wins buy the coin and drop it to new traders.
 
 X LINK
-SITE
+afterkick.xyz
 
 ------------------------------------------------------------------
 LAUNCH THREAD
@@ -22,7 +22,7 @@ Afterkick is live on Elysium.
 Launch a coin and link up to ten Hyperliquid perps: market, long or short, leverage. The lineup is written into the coin's contract.
 
 Pick a side. Play the lineup.
-SITE
+afterkick.xyz
 
 2/
 Every trade of the coin pays a 1% Uniswap v3 pool fee.
@@ -43,19 +43,19 @@ What's locked, what isn't:
 5/
 Perps lose too. Every round is on the board with its transaction, wins and losses alike.
 
-Check every move yourself: SITE/proof
+Check every move yourself: afterkick.xyz/proof
 
 ------------------------------------------------------------------
 PINNED POST (short)
 Coins on Elysium. Perps on Hyperliquid. Every win rolls the ball.
 Launch a coin, link up to ten perps, and its trading fees play the lineup.
-SITE  ·  proof: SITE/proof
+afterkick.xyz  ·  proof: afterkick.xyz/proof
 
 ------------------------------------------------------------------
 DEMO POST
 How a round plays, start to finish (recorded on a local fork of Elysium mainnet with a test wallet):
 [attach afterkick-demo.mp4]
-SITE
+afterkick.xyz
 
 ------------------------------------------------------------------
 DO NOT SAY

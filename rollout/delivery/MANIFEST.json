@@ -2,8 +2,8 @@
   "project": "Afterkick",
   "created": "2026-12-02",
   "version": "v2 fintech set",
-  "site": "https://afterkick-production.up.railway.app",
-  "kit": "https://afterkick-production.up.railway.app/kit",
+  "site": "https://afterkick.xyz",
+  "kit": "https://afterkick.xyz/kit",
   "repo": "https://github.com/JermWang/afterkick",
   "files": [
     {
@@ -80,6 +80,7 @@
   "notes": [
     "Graphics generated headlessly with Codex (built-in image generation) from rollout/graphics/v2/BRIEF.md; prompts in ART-DIRECTION-AND-PROMPTS.md.",
     "Demo recorded from the real UI with Playwright on a local fork of Elysium mainnet, test wallet, no real funds; intro/outro use the v2 campaign graphics.",
-    "LAUNCH-GUIDE.txt is internal and is not in the public zip."
-  ]
+    "LAUNCH-GUIDE.txt is internal and is not published on the kit page."
+  ],
+  "x": "https://x.com/afterkick_"
 }
