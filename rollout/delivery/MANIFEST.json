@@ -1,13 +1,15 @@
 {
   "project": "Afterkick",
   "created": "2026-12-02",
+  "version": "v2 fintech set",
   "site": "https://afterkick-production.up.railway.app",
   "kit": "https://afterkick-production.up.railway.app/kit",
+  "repo": "https://github.com/JermWang/afterkick",
   "files": [
     {
       "file": "afterkick-banner-1500x500.png",
-      "bytes": 857792,
-      "sha256": "f83cd3b348f7cd69d486e865dee3eaebb9c4c0a433fc215e3d132b6134a09afb"
+      "bytes": 905681,
+      "sha256": "944cbd062ef5a27d21780501dbec9d08ce73e9318723dd85f5cb69fcbbdaabf0"
     },
     {
       "file": "afterkick-demo-poster.jpg",
@@ -21,8 +23,8 @@
     },
     {
       "file": "afterkick-demo.mp4",
-      "bytes": 7465801,
-      "sha256": "e7f1c56d597b9db2cdb27627350eae3a0f85676c9ac1b29378f020f308572682"
+      "bytes": 7175720,
+      "sha256": "ea055a6ec0502dd4736c9e4c7008f4f16544396e65dbbc3ff389ed54a871ee1d"
     },
     {
       "file": "afterkick-demo.vtt",
@@ -35,24 +37,34 @@
       "sha256": "7ec2569191d1d5b2c936542c682ef1f06ce5142a60e48cf3d562ac64d9c826b1"
     },
     {
+      "file": "afterkick-og-1200x630.png",
+      "bytes": 794565,
+      "sha256": "d4647184e8f75243ca28889008aea7b112d5035dfcb4e8897297a511c527dce2"
+    },
+    {
       "file": "afterkick-pfp-1000.png",
-      "bytes": 1071262,
-      "sha256": "ee1f1d4577125801620654d115a9b2a10c908ac9582bbcc0efb38a3f67502056"
+      "bytes": 1140806,
+      "sha256": "10cb37eae79428751d436c3cb06f73a043306d5b879f5c84e8cefd26e84c0256"
+    },
+    {
+      "file": "afterkick-promo-flow-1920x1080.png",
+      "bytes": 1857659,
+      "sha256": "b6632977cd5cb7697b5f8b289e3d16e19b820cb1f1eeb7ffd8250b66117ea7c3"
     },
     {
       "file": "afterkick-promo-lineup-1920x1080.png",
-      "bytes": 3725323,
-      "sha256": "b0ce957f318c27f242ef3978fe97715debcc7c149b673a0867d608b2a35679f3"
+      "bytes": 2383734,
+      "sha256": "612dbfcb16187d001cf2eaf09967f7b6fb715d4d09f496ae39a501dbd8638541"
     },
     {
-      "file": "afterkick-promo-roll-1920x1080.png",
-      "bytes": 3284613,
-      "sha256": "128a220097df4fe9d9ef75ceb0a1161b81881c2c75ada94adeb9d76c281a790b"
+      "file": "afterkick-promo-proof-1920x1080.png",
+      "bytes": 1937720,
+      "sha256": "2fe4f1f4024ee82ca28b2853d8dd623331f636480f367914911e19c332de4d42"
     },
     {
       "file": "ART-DIRECTION-AND-PROMPTS.md",
-      "bytes": 10401,
-      "sha256": "b9b8ffb9571214269f68bbd026cab6d91146ca02bb33bee1f9a92834ff8e5c8c"
+      "bytes": 37028,
+      "sha256": "6aa4c22bcd3f1b0989b6b071f9f2db2fe99233dd3931f4b9f221998e6da5b70e"
     },
     {
       "file": "LAUNCH-COPY.txt",
@@ -61,13 +73,13 @@
     },
     {
       "file": "LAUNCH-GUIDE.txt",
-      "bytes": 2320,
-      "sha256": "a034ae6f70698eb8c235fff93eb53620afb6f652dc60c7d9d2aa4683dc80354d"
+      "bytes": 1531,
+      "sha256": "74bd59e26ed0a6189c611fa6c3904f09b04ab38e7a5ca582a4154de784f0d6bf"
     }
   ],
   "notes": [
-    "Graphics generated with Codex built-in image generation from BRIEF.md; prompts in ART-DIRECTION-AND-PROMPTS.md.",
-    "Demo recorded from the real UI with Playwright on a local fork of Elysium mainnet, test wallet, no real funds.",
+    "Graphics generated headlessly with Codex (built-in image generation) from rollout/graphics/v2/BRIEF.md; prompts in ART-DIRECTION-AND-PROMPTS.md.",
+    "Demo recorded from the real UI with Playwright on a local fork of Elysium mainnet, test wallet, no real funds; intro/outro use the v2 campaign graphics.",
     "LAUNCH-GUIDE.txt is internal and is not in the public zip."
   ]
 }

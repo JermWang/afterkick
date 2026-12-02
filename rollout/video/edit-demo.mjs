@@ -6,7 +6,7 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const dir = fileURLToPath(new URL('./', import.meta.url)).replace(/\\/g, '/');
-const g = dir + '../graphics/';
+const g = dir + '../graphics/v2/';
 const raw = (await readFile(dir + 'raw-path.txt', 'utf8')).trim().replace(/\\/g, '/');
 const timing = JSON.parse(await readFile(dir + 'timing.json', 'utf8'));
 const probe = f => Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).toString());
@@ -53,9 +53,9 @@ const filter = [
   `[intro][body][outro]concat=n=3:v=1:a=0,subtitles='${(dir + 'captions.ass').replace(':', '\\:')}':fontsdir='${fontsdir}',format=yuv420p[v]`
 ].join(';');
 execFileSync('ffmpeg', ['-y', '-loglevel', 'error',
-  '-loop', '1', '-t', String(INTRO), '-i', g + 'afterkick-promo-lineup-source.png',
+  '-loop', '1', '-t', String(INTRO), '-i', g + 'afterkick-promo-lineup-v2.png',
   '-i', raw,
-  '-loop', '1', '-t', String(OUTRO), '-i', g + 'afterkick-promo-roll-source.png',
+  '-loop', '1', '-t', String(OUTRO), '-i', g + 'afterkick-promo-flow-v2.png',
   '-filter_complex', filter, '-map', '[v]', '-c:v', 'libx264', '-preset', 'slow', '-crf', '20', '-movflags', '+faststart', '-r', '60', out], { stdio: 'inherit' });
 execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-ss', String(INTRO + 30), '-i', out, '-frames:v', '1', '-q:v', '3', dir + 'afterkick-demo-poster.jpg']);
 console.log(JSON.stringify({ out, seconds: probe(out), offset: OFFSET }));

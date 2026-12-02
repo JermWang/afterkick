@@ -1,0 +1,5 @@
+Saved all six PNGs in [this folder](C:/Users/dejes/OneDrive/Desktop/CURSOR/WEB3/Hyperball/rollout/graphics/v2), using built-in image generation and full-size inspection.
+
+[NOTES.md](C:/Users/dejes/OneDrive/Desktop/CURSOR/WEB3/Hyperball/rollout/graphics/v2/NOTES.md) records dimensions, 2–3 attempts per asset, and complete prompts.
+
+Minor geometry differences remain in the small generated logo marks; these are documented in the notes.
