@@ -72,14 +72,17 @@
     for (const c of ['fit1', 'fit2', 'fit3']) { if (acts.getBoundingClientRect().left - bug.getBoundingClientRect().right >= 10) break; bug.classList.add(c); }
   }
   window.addEventListener('resize', fitBug);
+  // The floating notice is only for real problems (the server not answering, the engine paused). Launches not being
+  // open yet is shown quietly on the lineup builder instead. A closed notice stays closed in this browser.
   function paintNotice() {
-    const n = $('#notice'); if (sessionStorage.getItem('ak:notice-x') === noticeKey()) { n.hidden = true; return; } if (!CFG) { n.hidden = false; n.innerHTML = 'The Afterkick server did not answer. Data on this page may be missing.<button class="nx" aria-label="Dismiss">×</button>'; return; }
-    if (!CFG.live) { n.hidden = false; n.innerHTML = 'Launches are not open yet. The board, perps and proof are live; coin launches open once the launcher is deployed and the engine is running.<button class="nx" aria-label="Dismiss">×</button>'; return; }
-    if (CFG.paused) { n.hidden = false; n.innerHTML = 'The round engine is paused. Open positions keep their take-profit and stop on Hyperliquid; no new rounds open until it resumes.<button class="nx" aria-label="Dismiss">×</button>'; return; }
-    n.hidden = true;
+    const n = $('#notice'), key = noticeKey();
+    let gone = ''; try { gone = localStorage.getItem('ak:notice-x') || ''; } catch (_) { }
+    if (key === 'ok' || key === 'closed' || gone === key) { n.hidden = true; return; }
+    n.hidden = false;
+    n.innerHTML = (key === 'down' ? 'The Afterkick server did not answer. Data on this page may be missing.' : 'The round engine is paused. Open positions keep their take-profit and stop on Hyperliquid; no new rounds open until it resumes.') + '<button class="nx" aria-label="Dismiss">×</button>';
   }
-  const noticeKey = () => !CFG ? 'down' : !CFG.live ? 'closed' : CFG.paused ? 'paused' : 'ok';
-  $('#notice').addEventListener('click', e => { if (e.target.closest('.nx')) { $('#notice').hidden = true; try { sessionStorage.setItem('ak:notice-x', noticeKey()); } catch (_) { } } });
+  const noticeKey = () => !CFG ? 'down' : CFG.paused ? 'paused' : !CFG.live ? 'closed' : 'ok';
+  $('#notice').addEventListener('click', e => { if (e.target.closest('.nx')) { $('#notice').hidden = true; try { localStorage.setItem('ak:notice-x', noticeKey()); } catch (_) { } } });
   function paintCa() {
     const ca = CFG && CFG.ca; if (!ca || !ADDR.test(ca)) return;
     const b = $('#bugCa'); b.hidden = false; $('#bugCaTxt').textContent = short(ca); b.onclick = () => copy(ca, 'Contract address');
@@ -385,6 +388,7 @@
     const open = CFG && CFG.live;
     btn.textContent = !open ? 'Launches open soon' : HB.address ? `Launch $${sym}` : 'Connect a wallet to launch';
     btn.disabled = !open;
+    const soon = $('#lnSoon'); if (soon) soon.hidden = !!open;
     const fee = CFG && CFG.launchFee != null ? CFG.launchFee : null;
     $('#lnSum').innerHTML = `Launch: <b>${fee != null ? fee + ' HYPE' : 'the launch fee'}</b>${firstBuy ? ` + <b>${firstBuy} HYPE</b> first buy` : ''} + gas, on Elysium. ${LINEUP.length ? `Lineup: <b>${LINEUP.map(l => esc(l.coin) + ' ' + (l.side === 'long' ? 'L' : 'S') + l.lev + 'x').join(' · ')}</b>.` : ''}`;
     $('#lnErr').textContent = p.length && (imgFile || $('#fName').value || $('#fSym').value || LINEUP.length) ? p[0] : '';
