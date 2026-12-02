@@ -27,11 +27,18 @@ const H = n => Number(formatEther(BigInt(n)));
 let LCFG = null, LCFG_AT = 0, boot = null;
 async function launcherCfg() {
   if (!cfg.launcher) return null;
-  if (LCFG && Date.now() - LCFG_AT < 60000) return LCFG;
-  const r = n => ely.pub.readContract({ address: cfg.launcher, abi: ABI.launcher, functionName: n });
-  const [launchFee, maxFirstBuy, startTick, share, signer, treasury, count, owner] = await Promise.all(['launchFee', 'maxFirstBuy', 'startTick', 'PROTOCOL_SHARE_BPS', 'signer', 'treasury', 'coinCount', 'owner'].map(r));
-  LCFG = { launchFee, maxFirstBuy, startTick: Number(startTick), shareBps: Number(share), signer, treasury, count: Number(count), owner, startFdvHype: Math.pow(1.0001, Number(startTick)) * 1e9 };
-  LCFG_AT = Date.now(); return LCFG;
+  if (LCFG && Date.now() - LCFG_AT < 600000) return LCFG;
+  try {
+    const r = n => ely.pub.readContract({ address: cfg.launcher, abi: ABI.launcher, functionName: n });
+    const v = {};
+    for (const n of ['launchFee', 'maxFirstBuy', 'startTick', 'PROTOCOL_SHARE_BPS', 'signer', 'treasury', 'coinCount', 'owner']) v[n] = await r(n);
+    LCFG = { launchFee: v.launchFee, maxFirstBuy: v.maxFirstBuy, startTick: Number(v.startTick), shareBps: Number(v.PROTOCOL_SHARE_BPS), signer: v.signer, treasury: v.treasury, count: Number(v.coinCount), owner: v.owner, startFdvHype: Math.pow(1.0001, Number(v.startTick)) * 1e9 };
+    LCFG_AT = Date.now(); return LCFG;
+  } catch (e) {
+    console.warn('launcher settings: ' + String(e.shortMessage || e.message).slice(0, 160));
+    if (LCFG) return LCFG;      // keep the last good copy
+    throw e;
+  }
 }
 
 // ------------------------------------------------------------------ public shapes

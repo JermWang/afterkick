@@ -6,7 +6,8 @@ import { ADDR, ABI, elysium, POOL_FEE } from './chain.mjs';
 
 export function makeChain(cfg) {
   const chain = elysium(cfg.rpc);
-  const pub = createPublicClient({ chain, transport: http(cfg.rpc, { retryCount: 2, timeout: 20000, batch: { wait: 10 } }) });
+  // no JSON-RPC batching: Elysium's public RPC rate-limits batches. Calls go one by one and retry with backoff.
+  const pub = createPublicClient({ chain, transport: http(cfg.rpc, { retryCount: 4, retryDelay: 400, timeout: 20000 }) });
   const walletOf = account => createWalletClient({ account, chain, transport: http(cfg.rpc, { retryCount: 1, timeout: 30000 }) });
   const coinAccount = index => mnemonicToAccount(cfg.mnemonic, { addressIndex: index });
   const keeper = cfg.keeperKey ? privateKeyToAccount(cfg.keeperKey) : null;
