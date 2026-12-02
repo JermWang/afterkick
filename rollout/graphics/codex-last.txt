@@ -1,0 +1,8 @@
+Created and visually checked all four PNGs using built-in image generation, saved under the exact filenames:
+
+- `afterkick-pfp-source.png` — 1254×1254
+- `afterkick-banner-source.png` — 1500×500
+- `afterkick-promo-lineup-source.png` — 1920×1080
+- `afterkick-promo-roll-source.png` — 1920×1080
+
+Regenerated the rolling scene to correct its skewed mark. Final prompts and dimensions are in [NOTES.md](C:/Users/dejes/OneDrive/Desktop/CURSOR/WEB3/Hyperball/rollout/graphics/NOTES.md).

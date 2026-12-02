@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Arial Black,30,&H004C99FF,&H004C99FF,&H00351910,&H00351910,0,1,0,0,100,100,1,0,1,0,0,1,170,170,82,1
+Style: Text,Arial,30,&H00E8F3F7,&H00E8F3F7,&H00351910,&H00351910,0,0,0,0,100,100,0,0,1,0,0,1,170,170,36,1
+Style: Note,Arial,22,&H00C1ADA5,&H00C1ADA5,&H00351910,&H00351910,0,0,0,0,100,100,0,0,1,0,0,3,60,60,36,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.50,0:00:08.45,Title,,0,0,0,,AFTERKICK
+Dialogue: 0,0:00:03.50,0:00:08.45,Text,,0,0,0,,Coins on Elysium whose trading fees play a lineup of Hyperliquid perps.
+Dialogue: 0,0:00:08.45,0:00:16.85,Title,,0,0,0,,01 / HOW A ROUND PLAYS
+Dialogue: 0,0:00:08.45,0:00:16.85,Text,,0,0,0,,Fees open the next perp. A win buys the coin and drops it to new traders.
+Dialogue: 0,0:00:16.85,0:00:21.09,Title,,0,0,0,,02 / SCOUT THE PERPS
+Dialogue: 0,0:00:16.85,0:00:21.09,Text,,0,0,0,,Live Hyperliquid markets. Add any perp, long or short.
+Dialogue: 0,0:00:21.09,0:00:35.28,Title,,0,0,0,,03 / BUILD THE LINEUP
+Dialogue: 0,0:00:21.09,0:00:35.28,Text,,0,0,0,,Name the coin, then set each link: market, side and leverage.
+Dialogue: 0,0:00:35.28,0:00:49.36,Title,,0,0,0,,04 / CONNECT AND LAUNCH
+Dialogue: 0,0:00:35.28,0:00:49.36,Text,,0,0,0,,Your wallet signs one transaction on Elysium. The first buy lands in it, before anyone else.
+Dialogue: 0,0:00:49.36,0:01:00.55,Title,,0,0,0,,05 / THE COIN'S BOARD
+Dialogue: 0,0:00:49.36,0:01:00.55,Text,,0,0,0,,Price from its pool, the lineup in order, and every round with its transaction.
+Dialogue: 0,0:01:00.55,0:01:07.07,Title,,0,0,0,,06 / CHECK IT YOURSELF
+Dialogue: 0,0:01:00.55,0:01:07.07,Text,,0,0,0,,The proof page calls Elysium, Hyperliquid and Relay live and lists every transaction.
+Dialogue: 0,0:01:07.07,0:01:10.86,Title,,0,0,0,,PICK A SIDE. PLAY THE LINEUP.
+Dialogue: 0,0:01:07.07,0:01:10.86,Text,,0,0,0,,Perps carry real risk. Every round is on the board, wins and losses.
+Dialogue: 0,0:00:03.50,0:00:09.50,Note,,0,0,0,,Recorded on a local fork of Elysium mainnet with a test wallet. No real funds moved.

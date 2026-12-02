@@ -1,0 +1,153 @@
+{
+  "duration": 84.2,
+  "scenes": [
+    {
+      "at": 0.001,
+      "title": "AFTERKICK",
+      "text": "Coins on Elysium whose trading fees play a lineup of Hyperliquid perps."
+    },
+    {
+      "at": 6.189,
+      "title": "01 / HOW A ROUND PLAYS",
+      "text": "Fees open the next perp. A win buys the coin and drops it to new traders."
+    },
+    {
+      "at": 16.683,
+      "title": "02 / SCOUT THE PERPS",
+      "text": "Live Hyperliquid markets. Add any perp, long or short."
+    },
+    {
+      "at": 21.987,
+      "title": "03 / BUILD THE LINEUP",
+      "text": "Name the coin, then set each link: market, side and leverage."
+    },
+    {
+      "at": 39.72,
+      "title": "04 / CONNECT AND LAUNCH",
+      "text": "Your wallet signs one transaction on Elysium. The first buy lands in it, before anyone else."
+    },
+    {
+      "at": 57.322,
+      "title": "05 / THE COIN'S BOARD",
+      "text": "Price from its pool, the lineup in order, and every round with its transaction."
+    },
+    {
+      "at": 71.311,
+      "title": "06 / CHECK IT YOURSELF",
+      "text": "The proof page calls Elysium, Hyperliquid and Relay live and lists every transaction."
+    },
+    {
+      "at": 79.458,
+      "title": "PICK A SIDE. PLAY THE LINEUP.",
+      "text": "Perps carry real risk. Every round is on the board, wins and losses."
+    }
+  ],
+  "clicks": [
+    {
+      "at": 4.481,
+      "x": 1262,
+      "y": 340.5
+    },
+    {
+      "at": 20.327,
+      "x": 144.5,
+      "y": 522.09375
+    },
+    {
+      "at": 23.375,
+      "x": 546.984375,
+      "y": 424.65625
+    },
+    {
+      "at": 26.141,
+      "x": 546.984375,
+      "y": 507.40625
+    },
+    {
+      "at": 28.095,
+      "x": 480.984375,
+      "y": 877.15625
+    },
+    {
+      "at": 30.031,
+      "x": 213.3515625,
+      "y": 450.15625
+    },
+    {
+      "at": 31.265,
+      "x": 480.984375,
+      "y": 470.90625
+    },
+    {
+      "at": 33.083,
+      "x": 211.9921875,
+      "y": 520.90625
+    },
+    {
+      "at": 34.334,
+      "x": 580.453125,
+      "y": 475.28125
+    },
+    {
+      "at": 35.57,
+      "x": 704.96875,
+      "y": 333.78125
+    },
+    {
+      "at": 36.812,
+      "x": 704.96875,
+      "y": 333.78125
+    },
+    {
+      "at": 38.044,
+      "x": 480.984375,
+      "y": 854.65625
+    },
+    {
+      "at": 40.471,
+      "x": 1369.640625,
+      "y": 42
+    },
+    {
+      "at": 41.713,
+      "x": 800,
+      "y": 441.515625
+    },
+    {
+      "at": 43.769,
+      "x": 480.984375,
+      "y": 774.90625
+    },
+    {
+      "at": 58.058,
+      "x": 726.171875,
+      "y": 674.46875
+    },
+    {
+      "at": 62.322,
+      "x": 1193.140625,
+      "y": 655.875
+    },
+    {
+      "at": 65.45,
+      "x": 1193.140625,
+      "y": 749.125
+    },
+    {
+      "at": 72.045,
+      "x": 1254.96875,
+      "y": 42
+    },
+    {
+      "at": 75.487,
+      "x": 564.1953125,
+      "y": 691.921875
+    },
+    {
+      "at": 80.201,
+      "x": 103.28125,
+      "y": 39
+    }
+  ],
+  "recorded": "Local fork of Elysium mainnet, test wallet, no real funds."
+}

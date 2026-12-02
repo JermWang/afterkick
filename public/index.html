@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Afterkick | The match board</title>
+<meta name="description" content="Launch a coin on Elysium with a lineup of Hyperliquid perps. Its trading fees play the lineup; wins buy the coin and drop it to new traders.">
+<meta name="theme-color" content="#1934ae">
+<meta property="og:title" content="Afterkick">
+<meta property="og:description" content="Pick a side. Play the lineup. Coins on Elysium whose fees trade Hyperliquid perps.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/afterkick-share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Afterkick">
+<meta name="twitter:description" content="Pick a side. Play the lineup.">
+<meta name="twitter:image" content="/afterkick-share.png">
+<link rel="icon" type="image/png" href="/afterkick-icon.png">
+<link rel="apple-touch-icon" href="/afterkick-icon.png">
+<link href="/css/fonts.css?v=6" rel="stylesheet">
+<link rel="stylesheet" href="/css/hb.css?v=6">
+<link rel="stylesheet" href="/css/afterkick.css?v=6">
+</head>
+<body>
+<div id="grain" aria-hidden="true"></div>
+
+<header id="bug">
+  <a class="bug-brand" href="/" data-link aria-label="Afterkick home">
+    <span class="ak-mark" aria-hidden="true"></span>
+    <span class="bug-word">AFTERKICK</span>
+  </a>
+  <span class="bug-seg bug-live"><i></i>ELYSIUM</span>
+  <span class="bug-seg bug-tick" id="bugTick"><b>HYPE</b><span>—</span></span>
+  <button class="bug-seg bug-ca" id="bugCa" hidden title="Copy the Afterkick contract address"><b>CA</b><span id="bugCaTxt"></span></button>
+</header>
+<nav id="acts">
+  <a href="/#play" data-link class="tab">How it plays</a>
+  <a href="/#board" data-link class="tab">Board</a>
+  <a href="/#perps" data-link class="tab">Perps</a>
+  <a href="/#rules" data-link class="tab">Rules</a>
+  <a href="/proof" data-link class="tab">Proof</a>
+  <button class="btn btn-ghost" id="wBtn">Connect</button>
+  <a class="btn btn-go" href="/launch" data-link>Build a lineup</a>
+  <button class="burger" id="burger" aria-label="Menu"><i></i><i></i></button>
+</nav>
+<div id="drawer" hidden>
+  <a href="/#play" data-link>How it plays</a><a href="/#board" data-link>Board</a><a href="/#perps" data-link>Perps</a><a href="/#reach" data-link>Did it reach you?</a><a href="/#rules" data-link>Rules</a><a href="/proof" data-link>Proof</a><a href="/launch" data-link class="go">Build a lineup</a>
+</div>
+<div id="notice" hidden></div>
+
+<main id="home">
+  <section id="kick">
+    <canvas id="led" aria-hidden="true"></canvas>
+    <div class="kick-led-cap" id="ledCap" aria-hidden="true"><span class="dot"></span><b>HYPE-PERP</b><span id="ledPx">live</span><span class="sep">1H</span></div>
+    <div class="kick-copy">
+      <p class="lower"><span class="lower-tag">KICK-OFF</span><span>Coins on Elysium · perps on Hyperliquid</span></p>
+      <h1><span class="l1">Pick a side.</span><span class="l2">Play the lineup.</span></h1>
+      <p class="sub">Launch a coin on Elysium and link up to ten Hyperliquid perps. Its trading fees play the lineup one round at a time. Wins buy the coin and drop it to new traders.</p>
+      <div class="cta"><a class="btn btn-go btn-lg" href="/launch" data-link>Build a lineup</a><a class="btn btn-line btn-lg" href="#play" data-scroll>Watch a round play</a></div>
+      <div class="kick-ca" id="kickCa" hidden>
+        <button class="kick-ca-main" id="kickCaCopy" type="button" title="Copy the contract address"><span class="kick-ca-tag">CA</span><span class="kick-ca-addr" id="kickCaTxt"></span><span class="kick-ca-copy">Copy</span></button>
+        <a class="btn btn-go kick-ca-btn" id="kickCaBuy" data-link>Trade</a><a class="btn btn-line kick-ca-btn" id="kickCaChart" target="_blank" rel="noopener">Explorer</a>
+        <span class="kick-ca-px" id="kickCaPx" hidden></span>
+      </div>
+    </div>
+    <aside class="sheet" id="sheetCard" aria-label="Sample lineup">
+      <div class="sheet-head"><span>SAMPLE LINEUP</span><em>tap to flip</em></div>
+      <ol class="sheet-rows" id="sheetRows"></ol>
+      <a class="sheet-go" href="/launch" data-link id="sheetGo">Start with this lineup →</a>
+    </aside>
+    <div class="pitch" aria-hidden="true"><div class="pitch-line"></div></div>
+    <div id="ballStage" aria-label="The ball. Drag and flick it."><div id="ball"><canvas id="ballCv" width="360" height="360"></canvas></div><div class="ball-hint" id="ballHint">flick the ball</div></div>
+  </section>
+
+  <section id="play">
+    <div class="play-sticky">
+      <div class="play-head">
+        <p class="lower"><span class="lower-tag">THE PLAY</span><span>One round, start to finish</span></p>
+        <h2>How a round plays</h2>
+      </div>
+      <div class="board-wrap">
+        <svg id="tactics" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg>
+        <div class="tac-ball" id="tacBall"><img src="/assets/brand/mark-128.png" alt=""></div>
+      </div>
+      <ol class="play-steps" id="playSteps">
+        <li data-i="0"><b>01</b><h3>Kick-off</h3><p>You launch the coin on Elysium and link up to ten Hyperliquid perps: the market, long or short, and the leverage. The lineup is written into the coin's contract.</p></li>
+        <li data-i="1"><b>02</b><h3>Fees in play</h3><p>Every trade of your coin pays a 1% pool fee. The coin's share lands in its own wallet, and moves to its Hyperliquid account through Relay.</p></li>
+        <li data-i="2"><b>03</b><h3>The next perp opens</h3><p>Once the account holds enough, the next perp in the lineup opens: isolated margin, a take-profit, a stop and a time limit. Then the turn passes on.</p></li>
+        <li data-i="3"><b>04</b><h3>Win or out</h3><p>A round closes at its take-profit, its stop or its time limit. A loss ends that round. A profit after fees is a goal.</p></li>
+        <li data-i="4"><b>05</b><h3>The ball rolls</h3><p>The win comes back to Elysium, buys your coin, and drops equal slices to recent Elysium traders who don't hold it. One drop per wallet, nothing to claim.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="board">
+    <div class="sec-head">
+      <p class="lower"><span class="lower-tag live"><i></i>LIVE</span><span>Coins with perps in play</span></p>
+      <h2>On the board</h2>
+    </div>
+    <div class="board-grid">
+      <div class="matches" id="matches"></div>
+      <aside class="pbp">
+        <div class="pbp-head"><b>PLAY-BY-PLAY</b><span id="pbpNote">every money move, with its transaction</span></div>
+        <ol id="pbp"></ol>
+      </aside>
+    </div>
+  </section>
+
+  <section id="perps">
+    <div class="sec-head row">
+      <div>
+        <p class="lower"><span class="lower-tag">SCOUTING</span><span>Live from Hyperliquid</span></p>
+        <h2>Pick your perps</h2>
+      </div>
+      <div class="perp-tools"><input id="perpQ" type="search" placeholder="Search a market" autocomplete="off" spellcheck="false"><div class="seg" id="perpSort"><button data-s="vol" class="on">Volume</button><button data-s="chg">Movers</button><button data-s="lev">Leverage</button></div></div>
+    </div>
+    <div class="perp-grid" id="perpGrid"></div>
+    <p class="fine" id="perpNote">Prices are Hyperliquid mark prices. Afterkick caps leverage at 10x, and never above a market's own limit.</p>
+  </section>
+
+  <section id="reach">
+    <div class="reach-card">
+      <div>
+        <p class="lower"><span class="lower-tag">REPLAY</span><span>Wallet check</span></p>
+        <h2>Did the ball reach you?</h2>
+        <p class="sub">Paste an Elysium wallet (0x…). If a win dropped a coin there, you will see which one, when, and the transaction.</p>
+      </div>
+      <form id="reachForm" class="reach-form"><input id="reachIn" placeholder="0x… wallet address" autocomplete="off" spellcheck="false"><button class="btn btn-go">Check</button></form>
+      <div id="reachOut" class="reach-out"></div>
+      <p class="reach-opt"><button type="button" class="linkbtn" id="optBtn">Switch drops off for my wallet</button></p>
+    </div>
+  </section>
+
+  <section id="rules">
+    <div class="sec-head"><p class="lower"><span class="lower-tag">RULEBOOK</span><span>Read before kick-off</span></p><h2>Rules of the game</h2></div>
+    <div class="rulebook" id="rulebook"></div>
+  </section>
+
+  <footer id="foot">
+    <div class="foot-word" aria-hidden="true">AFTERKICK</div>
+    <div class="foot-row">
+      <p class="foot-tag">Every win rolls the ball.</p>
+      <div class="foot-links"><a href="/launch" data-link>Build a lineup</a><a href="#board" data-scroll>Board</a><a href="#rules" data-scroll>Rules</a><a href="/proof" data-link>Proof</a><a href="/kit">Media kit</a><a id="footRepo" target="_blank" rel="noopener" hidden>Code</a><a id="footX" href="https://x.com" target="_blank" rel="noopener" hidden>X</a><span class="foot-ca" id="footCa" hidden></span></div>
+    </div>
+    <p class="foot-fine">Afterkick runs on Elysium (chain 99901) and trades on Hyperliquid. Perps carry real risk, and leverage cuts both ways. The contracts have not had an independent audit. Nothing here is financial advice.</p>
+  </footer>
+</main>
+
+<main id="launch" hidden>
+  <div class="ln-wrap">
+    <form class="ln-form" id="lnForm" autocomplete="off">
+      <p class="lower"><span class="lower-tag">TEAM SHEET</span><span>Build a lineup</span></p>
+      <h1 class="ln-h">Name the coin. Pick the lineup.</h1>
+
+      <div class="ln-block">
+        <div class="ln-bh"><b>1</b><span>The coin</span></div>
+        <div class="ln-coin">
+          <label class="drop" id="imgDrop"><input type="file" id="imgIn" accept="image/png,image/jpeg,image/webp,image/gif" hidden><span class="drop-in"><img id="imgPrev" alt="" hidden><em>Coin image</em></span></label>
+          <div class="ln-fields">
+            <label class="fld"><span>Name</span><input id="fName" maxlength="32" placeholder="Club name"></label>
+            <label class="fld"><span>Ticker</span><input id="fSym" maxlength="10" placeholder="CLUB"></label>
+          </div>
+        </div>
+        <label class="fld"><span>Description <em>optional</em></span><textarea id="fDesc" rows="2" maxlength="300" placeholder="What is this ball about?"></textarea></label>
+        <details class="ln-more"><summary>Links <em>optional</em></summary>
+          <div class="ln-fields three"><label class="fld"><span>X</span><input id="fX" placeholder="https://x.com/…"></label><label class="fld"><span>Telegram</span><input id="fTg" placeholder="https://t.me/…"></label><label class="fld"><span>Website</span><input id="fWeb" placeholder="https://…"></label></div>
+        </details>
+      </div>
+
+      <div class="ln-block">
+        <div class="ln-bh"><b>2</b><span>The lineup</span><em id="lnCount">0 / 10</em></div>
+        <ol class="lineup" id="lineup"></ol>
+        <div class="pick">
+          <input id="pickQ" type="search" placeholder="Add a perp: BTC, ETH, SOL, HYPE…" spellcheck="false">
+          <div class="pick-list" id="pickList"></div>
+        </div>
+      </div>
+
+      <div class="ln-block">
+        <div class="ln-bh"><b>3</b><span>First buy</span><em>optional</em></div>
+        <div class="seg wide" id="buySeg"><button type="button" data-v="0" class="on">None</button><button type="button" data-v="0.5">0.5 HYPE</button><button type="button" data-v="1">1 HYPE</button><button type="button" data-v="2">2 HYPE</button><button type="button" data-v="5">5 HYPE</button></div>
+        <p class="fine" style="margin-top:10px">The first buy happens in the launch transaction itself, so nobody can buy before you.</p>
+      </div>
+
+      <div class="ln-go">
+        <p class="ln-sum" id="lnSum"></p>
+        <p class="ln-err" id="lnErr"></p>
+        <button class="btn btn-go btn-lg" id="lnBtn" type="submit">Connect a wallet to launch</button>
+      </div>
+    </form>
+
+    <aside class="ln-prev">
+      <div class="ln-prev-in">
+        <div class="tv">
+          <div class="tv-top"><span class="tv-live"><i></i>PREVIEW</span><span id="pvRound">ROUND 1</span></div>
+          <div class="tv-match">
+            <div class="tv-coin"><div class="tv-img" id="pvImg"><img src="/assets/brand/mark-256.png" alt=""></div><b id="pvSym">$TICKER</b><span id="pvName">Your coin</span></div>
+            <div class="tv-vs">rolls</div>
+            <ol class="tv-lineup" id="pvLineup"></ol>
+          </div>
+          <div class="tv-foot" id="pvFoot">Add perps to see the order they open in.</div>
+        </div>
+        <div class="ln-ball"><canvas id="lnBallCv" width="360" height="360"></canvas></div>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<main id="coin" hidden><div class="coin-wrap" id="coinView"></div></main>
+
+<main id="proof" hidden>
+  <div class="coin-wrap pf">
+    <p class="lower"><span class="lower-tag">PROOF</span><span>Check it yourself</span></p>
+    <h1 class="ln-h">Check every move yourself</h1>
+    <p class="sub">Every launch, fee claim, transfer, round, buy and drop is listed below with its transaction. The live check calls each outside service from this server right now and shows the raw answer.</p>
+    <div class="pf-grid">
+      <div class="c-card"><h3>Live check</h3><div id="pfLive" class="pf-live"><p class="dim">Running…</p></div><button class="btn btn-line" id="pfRerun" type="button">Run again</button></div>
+      <div class="c-card"><h3>Contracts</h3><div id="pfContracts"></div></div>
+    </div>
+    <div class="c-card pf-wide"><h3>On-chain record</h3><ol class="rd-log" id="pfEvents"></ol></div>
+    <div class="c-card pf-wide"><h3>What Afterkick does not do</h3>
+      <ul class="pf-limits">
+        <li>It does not promise wins, or any price for any coin. Rounds lose as well as win.</li>
+        <li>The trading side is custodial. Afterkick's server holds the key of each coin's wallet, which is also its Hyperliquid account. The pool's liquidity is different: the launcher contract holds it, and no one can take it out.</li>
+        <li>It does not reach Hyperliquid from Elysium directly. Elysium has no live HyperCore access yet, so the money moves through Relay, an outside bridge. Relay's quotes and fees apply.</li>
+        <li>The launcher's owner can change the launch fee, the signer, the starting price and the first-buy cap. These apply to future launches only. The treasury address and its share are fixed at deployment. The owner has no power over launched coins, their pools or their fees.</li>
+        <li>Drops go to wallets that sent and received their own buy on Elysium's Uniswap v3 pools. A trade that routes through a contract and pays out from it does not count. Picking at random and the minimum buy make drops harder to farm, not impossible.</li>
+        <li>The contracts have local automated tests against a fork of Elysium mainnet. They have not had an independent audit.</li>
+      </ul>
+    </div>
+  </div>
+</main>
+
+<div id="modal" hidden><div class="modal-in" id="modalIn"></div></div>
+<div id="steps" hidden><div class="steps-in"><div class="steps-ball"><img src="/assets/brand/mark-256.png" alt=""></div><h3 id="stTitle">Kick-off</h3><ol id="stList"></ol><div id="stDone"></div><button class="steps-x" id="stClose" aria-label="Close">×</button></div></div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="/js/core.js?v=6"></script>
+<script src="/js/led.js?v=6"></script>
+<script src="/js/roll.js?v=6"></script>
+<script src="/js/app.js?v=6"></script>
+</body>
+</html>

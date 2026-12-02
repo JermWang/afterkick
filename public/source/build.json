@@ -1,0 +1,23 @@
+{
+  "compiler": "0.8.39+commit.ce47f2c8.Emscripten.clang",
+  "settings": {
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "viaIR": true,
+    "evmVersion": "cancun"
+  },
+  "contracts": {
+    "AfterkickToken": {
+      "source": "contracts/AfterkickToken.sol",
+      "runtimeHash": "0xf6c73a4bae55706ae0167083e5becdbc3dac05847d7f8a643e479cc23a7bfb9d",
+      "creationCodeHash": "0xa2961881b3212ab2e7877d317459be055b4bf39d5fd85b2d194fe263889f28bb"
+    },
+    "AfterkickLauncher": {
+      "source": "contracts/AfterkickLauncher.sol",
+      "runtimeHash": "0x7666051d5835038eadfcaf5245a1564c2805f2d2a099ac3506be5d13ae3edfc6",
+      "creationCodeHash": "0xeb89a8d0b3309a052ed05f5cb7039daa56c464bf681a33991d4d05c803c57e42"
+    }
+  }
+}

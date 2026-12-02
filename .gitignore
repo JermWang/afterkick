@@ -1,0 +1,9 @@
+node_modules/
+data/
+.tmpdata/
+.env
+*.log
+rollout/video/raw/
+rollout/video/checks/
+rollout/graphics/codex-run.log
+.claude/

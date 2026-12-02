@@ -1,0 +1,8 @@
+node_modules/
+data/
+.tmpdata/
+rollout/
+test/
+.env
+*.log
+.claude/

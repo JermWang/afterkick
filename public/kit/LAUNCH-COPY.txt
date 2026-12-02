@@ -1,0 +1,63 @@
+AFTERKICK: LAUNCH COPY
+Every line below matches what the code does (see /proof and the rulebook). Post the launch thread only after the
+launcher is deployed on Elysium mainnet and the first real round shows its transactions on /proof.
+Replace SITE with the live domain (currently https://afterkick-production.up.railway.app).
+
+------------------------------------------------------------------
+X NAME
+Afterkick
+
+X BIO (160 max)
+Pick a side. Play the lineup. Coins on Elysium whose trading fees trade Hyperliquid perps. Wins buy the coin and drop it to new traders.
+
+X LINK
+SITE
+
+------------------------------------------------------------------
+LAUNCH THREAD
+
+1/
+Afterkick is live on Elysium.
+
+Launch a coin and link up to ten Hyperliquid perps: market, long or short, leverage. The lineup is written into the coin's contract.
+
+Pick a side. Play the lineup.
+SITE
+
+2/
+Every trade of the coin pays a 1% Uniswap v3 pool fee.
+
+The coin's share moves to its own Hyperliquid account and opens the next perp in the lineup: isolated margin, a take-profit, a stop and a time limit.
+
+3/
+A round that closes in profit is a win.
+
+The win comes back to Elysium, buys the coin, and drops it in equal slices to recent Elysium traders who don't hold it. One drop per wallet per coin. Nothing to claim.
+
+4/
+What's locked, what isn't:
+- the pool's liquidity sits in the launcher forever; no function removes it
+- the treasury share is fixed at deployment
+- each coin's trading account is run by Afterkick's server (custodial), and Relay moves money between Elysium and Hyperliquid
+
+5/
+Perps lose too. Every round is on the board with its transaction, wins and losses alike.
+
+Check every move yourself: SITE/proof
+
+------------------------------------------------------------------
+PINNED POST (short)
+Coins on Elysium. Perps on Hyperliquid. Every win rolls the ball.
+Launch a coin, link up to ten perps, and its trading fees play the lineup.
+SITE  ·  proof: SITE/proof
+
+------------------------------------------------------------------
+DEMO POST
+How a round plays, start to finish (recorded on a local fork of Elysium mainnet with a test wallet):
+[attach afterkick-demo.mp4]
+SITE
+
+------------------------------------------------------------------
+DO NOT SAY
+"guaranteed", "risk-free", "can't lose", "passive income", "APY", "audited", "partnered with Hyperliquid/Kinetiq",
+"non-custodial" (the trading side is custodial), "fully on-chain" (the round engine runs on Afterkick's server).

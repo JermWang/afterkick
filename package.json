@@ -1,0 +1,26 @@
+{
+  "name": "afterkick",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/main.mjs",
+    "compile": "node scripts/compile.mjs",
+    "test": "node --test test/*.test.mjs",
+    "deploy:launcher": "node --env-file-if-exists=.env scripts/deploy.mjs",
+    "local:fork": "node scripts/local-fork.mjs",
+    "keys": "node scripts/keys.mjs"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "dependencies": {
+    "@nktkas/hyperliquid": "^0.33.3",
+    "viem": "^2.58.8"
+  },
+  "devDependencies": {
+    "@foundry-rs/anvil": "^1.7.1",
+    "@openzeppelin/contracts": "^5.6.1",
+    "playwright": "^1.65.0",
+    "solc": "^0.8.39"
+  }
+}

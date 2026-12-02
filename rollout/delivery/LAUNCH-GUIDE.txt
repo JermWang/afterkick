@@ -1,0 +1,22 @@
+AFTERKICK: LAUNCH GUIDE
+
+Done:
+- Site and engine on Railway: https://afterkick-production.up.railway.app (its own server, volume at /data).
+- The server made its own keys on its volume; an offline backup is at %USERPROFILE%\.afterkick\server-keys-backup.json.
+  Keep that file private. It holds the key to every coin's wallet and Hyperliquid account.
+- Treasury and launcher owner: 0x2379D861381cAC5e936083c6bd89f934B39276DA. Its key is TREASURY_PRIVATE_KEY in
+  %USERPROFILE%\.afterkick\secrets.env. That file's other keys (deployer, signer, keeper, mnemonic) are unused now.
+- Code: public repository (see SOURCE_REPO on the site footer).
+
+The one thing only a person can do: send HYPE on Elysium to the server's operations wallet
+   0xD620656790da30e01Ebc62cde58443CDae3330Ee   about 1 HYPE
+It then deploys the launcher by itself (about 0.015 HYPE of gas), checks every setting on-chain, and opens launches.
+The rest stays in that wallet to pay the gas for collecting each coin's fees. /api/health shows the progress.
+
+After that:
+1. First small live run: launch a coin from your own wallet, trade about 30 HYPE through it, and watch /proof. You should see
+   fees claimed, then fees moved to Hyperliquid, then a round opened with TP/SL, then the round settled, then on a win the
+   win sent home, the coin bought and the drop.
+2. Run larpcheck.app on the site, the CA and the launch post. Then post LAUNCH-COPY.txt.
+
+Emergency: set ENGINE_PAUSED=1 on Railway to stop new rounds. Open positions keep their take-profit and stop.
