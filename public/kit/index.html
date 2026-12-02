@@ -26,6 +26,10 @@
   .kit-files { display: grid; gap: 8px; padding: 16px; font: 13px var(--mono); }
   .kit-files a { color: var(--paper); text-decoration: underline; text-underline-offset: 3px; }
   @media (max-width: 860px) { .kit-grid { grid-template-columns: minmax(0, 1fr); } }
+  .kit-h2 { margin: 46px 0 16px; font-size: clamp(28px, 3.4vw, 44px); }
+  .kit-more { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .kit-more .kit-item.tall img { max-height: 560px; object-fit: contain; }
+  @media (max-width: 860px) { .kit-more { grid-template-columns: minmax(0, 1fr); } }
 </style>
 </head>
 <body>
@@ -53,6 +57,17 @@
       <a href="/kit/ART-DIRECTION-AND-PROMPTS.md" download>ART-DIRECTION-AND-PROMPTS.md (how the graphics were made)</a>
     </div></div>
   </div>
+<!-- more-artwork -->
+  <h2 class="kit-h2">More artwork</h2>
+  <div class="kit-grid kit-more">
+    <div class="kit-item"><img src="/kit/afterkick-live-1920x1080.png" alt="$AFTERKICK is live on Elysium" loading="lazy"><div class="row"><div><b>$AFTERKICK is live on Elysium</b><br><span>Announcement · 1920 × 1080</span></div><a class="dl" href="/kit/afterkick-live-1920x1080.png" download>PNG</a></div></div>
+    <div class="kit-item"><img src="/kit/afterkick-long-short-1920x1080.png" alt="Pick a side: long or short" loading="lazy"><div class="row"><div><b>Pick a side: long or short</b><br><span>Feature · 1920 × 1080</span></div><a class="dl" href="/kit/afterkick-long-short-1920x1080.png" download>PNG</a></div></div>
+    <div class="kit-item"><img src="/kit/afterkick-square-pick-1080.png" alt="Pick a side. Play the lineup." loading="lazy"><div class="row"><div><b>Pick a side. Play the lineup.</b><br><span>Square post · 1080 × 1080</span></div><a class="dl" href="/kit/afterkick-square-pick-1080.png" download>PNG</a></div></div>
+    <div class="kit-item"><img src="/kit/afterkick-square-ten-1080.png" alt="Ten perps. One coin." loading="lazy"><div class="row"><div><b>Ten perps. One coin.</b><br><span>Square post · 1080 × 1080</span></div><a class="dl" href="/kit/afterkick-square-ten-1080.png" download>PNG</a></div></div>
+    <div class="kit-item"><img src="/kit/afterkick-square-roll-1080.png" alt="Every win rolls the ball." loading="lazy"><div class="row"><div><b>Every win rolls the ball.</b><br><span>Square post · 1080 × 1080</span></div><a class="dl" href="/kit/afterkick-square-roll-1080.png" download>PNG</a></div></div>
+    <div class="kit-item tall"><img src="/kit/afterkick-story-1080x1920.png" alt="Pick a side. Play the lineup." loading="lazy"><div class="row"><div><b>Pick a side. Play the lineup.</b><br><span>Story · 1080 × 1920</span></div><a class="dl" href="/kit/afterkick-story-1080x1920.png" download>PNG</a></div></div>
+  </div>
+  <!-- /more-artwork -->
   <p class="fine" style="margin-top:28px">Colors: navy #101935 · blue #1c39ba · orange #ff994c · paper #f7f3e8.</p>
 </main>
 </body>

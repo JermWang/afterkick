@@ -1,0 +1,7 @@
+Created all six PNGs with the built-in image generator and saved them under the exact filenames in this folder:
+
+- Two landscape images: 1920×1080
+- Three square images: 1080×1080
+- One story: 1080×1920
+
+All passed full-size inspection on the first try. File details, attempt counts, and complete prompts are in [NOTES.md](C:/Users/dejes/OneDrive/Desktop/CURSOR/WEB3/Hyperball/rollout/graphics/v3/NOTES.md).
